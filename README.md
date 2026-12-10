@@ -1,2 +1,2 @@
-# ui-admin-alpha
-ui-admin QA용 레포지토리 입니다.
+# ncds-admin-docs
+ncds-admin 가이드용 레포지토리 입니다.

@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>NCDS Admin Blog</title>
+        <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin</link>
+        <description>NCDS Admin Blog</description>
+        <lastBuildDate>Tue, 03 Mar 2026 05:35:08 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ko</language>
+        <item>
+            <title><![CDATA[v1.5.5]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.5</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.5</guid>
+            <pubDate>Tue, 03 Mar 2026 05:35:08 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.5.5)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v155">ui-admin 릴리즈 노트 (v1.5.5)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.5#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v155" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.5.5)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.5.5)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2026. 3. 3. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.5#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Button 컴포넌트의 label prop 타입이 ReactNode를 지원하도록 변경되었습니다.</li>
+<li>Modal.Content, Modal.Actions 컴포넌트에 className prop을 추가하였습니다.</li>
+<li>Dropdown 아이템에 className prop을 추가하였습니다.</li>
+<li>DatePicker 컴포넌트에 className prop을 추가하였습니다.</li>
+<li>Input 컴포넌트의 leadingElement, trailingElement에 placement 옵션을 추가하였습니다.</li>
+<li>ButtonGroup 컴포넌트의 ButtonGroupProps, ButtonGroupItemProps 타입을 export하였습니다.</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="스타일-개선">스타일 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.5#%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="스타일 개선에 대한 직접 링크" title="스타일 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Input 컴포넌트의 leading, trailing element 스타일을 개선하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.5.4]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.4</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.4</guid>
+            <pubDate>Wed, 25 Feb 2026 06:19:39 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.5.4)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v154">ui-admin 릴리즈 노트 (v1.5.4)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.4#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v154" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.5.4)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.5.4)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2026. 2. 25. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="리팩토링">리팩토링<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.4#%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81" class="hash-link" aria-label="리팩토링에 대한 직접 링크" title="리팩토링에 대한 직접 링크">​</a></h3>
+<ul>
+<li>ImageFileInput 컴포넌트를 수정하였습니다.<!-- -->
+<ul>
+<li>destructive 마크업과 관련 css 를 수정하였습니다.</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.5.3]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.3</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.3</guid>
+            <pubDate>Tue, 24 Feb 2026 06:01:04 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.5.3)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v153">ui-admin 릴리즈 노트 (v1.5.3)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.3#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v153" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.5.3)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.5.3)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2026. 2. 24. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="신규-기능">신규 기능<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.3#%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5" class="hash-link" aria-label="신규 기능에 대한 직접 링크" title="신규 기능에 대한 직접 링크">​</a></h3>
+<ul>
+<li>imageFileInput 컴포넌트의 스타일을 추가하였습니다.<!-- -->
+<ul>
+<li>오류 상태일때 보여줄 수 있는 UI 스타일을 추가하였습니다.</li>
+</ul>
+</li>
+<li>RangeDatePickerWithButtons 컴포넌트에 periodItems prop을 추가하였습니다.<!-- -->
+<ul>
+<li>이 prop을 사용하면 PERIOD_ITEM 대신 프로젝트에 맞는 커스텀 기간 항목을 정의할 수 있습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.3#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>HorizontalTab 컴포넌트의 사이즈가 변경 안되는 이슈 수정했습니다.</li>
+<li>PasswordInput 컴포넌트의 onChange 이벤트가 동작 안되는 이슈 수정했습니다.</li>
+<li>DatePicker 컴포넌트의 선택날짜가 이전, 다음달일 경우 디자인 가이드와 안맞는 색상으로 표시되는 부분 수정했습니다.</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="스타일-개선">스타일 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.3#%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="스타일 개선에 대한 직접 링크" title="스타일 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>FileInput 컴포넌트의 힌트 스타일을 기존 1.5.1 버전 이하의 스타일로 복구하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.5.2]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.2</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.2</guid>
+            <pubDate>Thu, 19 Feb 2026 07:17:10 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.5.2)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v152">ui-admin 릴리즈 노트 (v1.5.2)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.2#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v152" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.5.2)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.5.2)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2026. 2. 19. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.2#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Pagination 컴포넌트의 모바일 예제 이전,다음버튼의 이슈를 수정하였습니다.</li>
+<li>Datepicker 컴포넌트를 수정하였습니다.<!-- -->
+<ul>
+<li>minDate, maxDate가 있고 allowInput: true(직접 입력) 일 경우 범위 벗어나는 이슈를 수정하였습니다.</li>
+<li>onValidationError 메서드를 옵션으로 추가 validation오류 일 경우 사용처에서 처리 가능하도록 추가 하였습니다. (react, html)</li>
+<li>날짜 시간 형식이 아닐 경우 입력 안되도록 수정 하였습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="스타일-개선">스타일 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.2#%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="스타일 개선에 대한 직접 링크" title="스타일 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>FileInput 컴포넌트의 스타일을 개선하였습니다.<!-- -->
+<ul>
+<li>힌트 텍스트 영역의 dot 스타일을 수정하였습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.2#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li>DatePicker, RangeDatePicker, RangeDatePickerWithButtons 컴포넌트의 가이드 문서 예제 코드 수정 및 onValidationError 예제를 추가하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.5.1]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.1</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.1</guid>
+            <pubDate>Fri, 06 Feb 2026 06:54:16 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.5.1)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v151">ui-admin 릴리즈 노트 (v1.5.1)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.1#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v151" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.5.1)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.5.1)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2026. 2. 6. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.1#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>modal의 title, subtitle의 타입, css 수정하였습니다.<!-- -->
+<ul>
+<li>modal의 title 타입에 ReactNode 추가하였습니다.</li>
+<li>css에 white-space: pre-line 추가하였습니다.</li>
+</ul>
+</li>
+<li>passwordInput 컴포넌트의 버튼 타입을 추가하였습니다.<!-- -->
+<ul>
+<li>비밀번호 보기, 숨기기 버튼의 타입을 Button으로 추가하였습니다.</li>
+</ul>
+</li>
+<li>buttonStepper 컴포넌트의 타입을 수정하였습니다.<!-- -->
+<ul>
+<li>버튼 타입을 Button 으로 추가하였습니다.</li>
+</ul>
+</li>
+<li>HorizontalTab의 button-white, button-primary 스타일 일부를 수정하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.5.0]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.0</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.0</guid>
+            <pubDate>Tue, 20 Jan 2026 02:30:35 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.5.0)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v150">ui-admin 릴리즈 노트 (v1.5.0)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.0#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v150" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.5.0)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.5.0)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2026. 1. 20. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="신규-기능">신규 기능<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.0#%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5" class="hash-link" aria-label="신규 기능에 대한 직접 링크" title="신규 기능에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Tooltip 컴포넌트의 props를 추가했습니다.<!-- -->
+<ul>
+<li>iconColor, iconStyle</li>
+</ul>
+</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/number-input">NumberInput 컴포넌트</a>를 추가하였습니다.<!-- -->
+<ul>
+<li>input의 number 타입을 대체하여 사용가능한 컴포넌트를 추가하였습니다.</li>
+</ul>
+</li>
+<li>Notification 컴포넌트의 type props의 타입을 추가하였습니다.<!-- -->
+<ul>
+<li>message 타입을 추가하였습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.5.0#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Datepicker 컴포넌트의 오류를 수정하였습니다.<!-- -->
+<ul>
+<li>0000-00-00으로 setDate()입력시 오류 데이터 노출 이슈 수정 했습니다. (빈 값으로 노출 처리) (Html)</li>
+<li>날짜 포멧이 아닐 경우 빈 값으로 노출 처리 되도록 수정 했습니다. (Html)</li>
+<li>시간 사용시 시작 시간은 00:00:00 종료 시간은 23:59:59로 자동 설정 되도록 수정 했습니다.(React, Html)</li>
+<li>datePickerOptions가 1개 이고 buttons가 없을우경우 date설정이 datePickerOptions 갯수 만큼 노출 되도록 수정 했습니다.(Html)</li>
+<li>시간 입력시 다음 시간 입력 후 마우스로 외부 클릭시 입력 시간 반영 안되는 이슈 수정 했습니다. (React, Html)</li>
+<li>fixedEndDate prop명을 useYesterdayAsEndDate으로 변경, 가이드 문서 수정 했습니다. (React)</li>
+</ul>
+</li>
+<li>Tooltip 컴포넌트의 content props 타입을 수정하였습니다. (React)<!-- -->
+<ul>
+<li>string -&gt; ReactNode</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.4.0]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.4.0</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.4.0</guid>
+            <pubDate>Mon, 24 Nov 2025 01:27:49 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.4.0)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v140">ui-admin 릴리즈 노트 (v1.4.0)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.4.0#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v140" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.4.0)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.4.0)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 11. 21. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="신규-기능">신규 기능<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.4.0#%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5" class="hash-link" aria-label="신규 기능에 대한 직접 링크" title="신규 기능에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Input 컴포넌트에 showTextCount Props를 추가하였습니다.<!-- -->
+<ul>
+<li>인풋 오른쪽에 텍스트 카운트 표시 여부를 선택할 수 있습니다.</li>
+</ul>
+</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/selectbox">SelectBox 컴포넌트</a>를 추가하였습니다.</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/combobox">ComboBox 컴포넌트</a>를 추가하였습니다.</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/switch">Switch 컴포넌트</a>를 추가하였습니다.</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/file-input">FileInput 컴포넌트</a>를 추가하였습니다.</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/image-file-input">ImageFileInput 컴포넌트</a>를 추가하였습니다.</li>
+<li>ui-admin-icon (dots-grid-02, flag-jp, flag-kr, flag-ch, flag-en, clock, clock-fast-forward, calendar) 업데이트했습니다.</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.4.0#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>보라색 계열 스타일 변수값을 추가하였습니다.<!-- -->
+<ul>
+<li>violet 50, 100, 200, 300, 400, 500, 600, 700</li>
+</ul>
+</li>
+<li>Button 컴포넌트의 hierarchy 수정, as 삭제 및 underline 추가하였습니다.<!-- -->
+<ul>
+<li>hierarchy : link 대신 text로 대체하였습니다. text-red 타입을 추가하였습니다.</li>
+<li>as: 버튼의 역할만 제공하기 위해서 제거하였습니다.</li>
+<li>underline: text hierarchy 외에 텍스트에 언더라인 스타일 추가되도록 props를 추가하였습니다.</li>
+</ul>
+</li>
+<li>ButtonGroup 컴포넌트에서 Button 컴포넌트 사용영역 props 업데이트건 반영하였습니다.</li>
+<li>DatePicker 컴포넌트를 수정하였습니다.<!-- -->
+<ul>
+<li>인풋창에 날짜와 시간을 입력할 수 있도록 수정하였습니다.</li>
+<li>시간만 설정할 수 있도록 수정하였습니다.</li>
+</ul>
+</li>
+<li>Horizontal Tab 컴포넌트를 수정하였습니다.<!-- -->
+<ul>
+<li>onCloseClick props를 추가하였습니다.</li>
+<li>onClick props가 menus props의 객체 내부로 이동하였습니다.</li>
+<li>menus props의 객체 구조를 수정하였습니다.</li>
+</ul>
+</li>
+<li>Pagination 컴포넌트에서 Button 컴포넌트 사용영역 props 업데이트건 반영하였습니다.</li>
+<li>Radio, Checkbox 컴포넌트의 react-hook-form 이슈를 수정하였습니다.<!-- -->
+<ul>
+<li>register props를 제거하였습니다.</li>
+<li>ref를 제대로 전달하지 못하는 이슈가 있어서 컴포넌트의 구조를 개선하였습니다.</li>
+</ul>
+</li>
+<li>Modal 컴포넌트를 수정하였습니다.</li>
+<li>Notification 컴포넌트를 수정하였습니다.<!-- -->
+<ul>
+<li>autoClose 기능이 추가되었습니다.</li>
+<li>supportTextLink / onHidePermanently : 링크 및 다시보지 않기 기능이 추가되었습니다.</li>
+<li>full-width / info type이 추가되었습니다.</li>
+</ul>
+</li>
+<li>ProgressBar 컴포넌트의 props를 추가하였습니다.<!-- -->
+<ul>
+<li>valueToPercent : value를 퍼센트로 변환하는 기능이 추가되었습니다.</li>
+<li>segments 옵션 : 다중 progressBar 옵션이 추가되었습니다.</li>
+</ul>
+</li>
+<li>Textarea 컴포넌트 영역의 높이가 조정 가능하도록 수정하였습니다.</li>
+<li>Tooltip 컴포넌트 수정<!-- -->
+<ul>
+<li>positioning auto : 화면 위치에 따라 툴팁의 위치가 자동 조정 됩니다 (default: top)</li>
+<li>short/long type 추가</li>
+</ul>
+</li>
+<li>Tag 컴포넌트 수정<!-- -->
+<ul>
+<li>tag 컴포넌트 내 글자 크기가 maxLength를 넘을 경우 마우스호버 시 툴팁형태로 노출됩니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.4.0#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li>ComboBox 컴포넌트의 가이드 문서를 추가하였습니다.</li>
+<li>SelectBox 컴포넌트의 가이드 문서를 추가하였습니다.</li>
+<li>FileInput 컴포넌트의 가이드 문서를 추가하였습니다.</li>
+<li>ImageFileInput 컴포넌트의 가이드 문서를 추가하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.3.0]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.3.0</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.3.0</guid>
+            <pubDate>Fri, 08 Aug 2025 06:51:46 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.3.0)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v130">ui-admin 릴리즈 노트 (v1.3.0)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.3.0#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v130" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.3.0)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.3.0)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 8. 8. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.3.0#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>select 스타일 수정<!-- -->
+<ul>
+<li>select 컴포넌트 picker icon 클릭시 포커스 되도록 수정하였습니다.</li>
+</ul>
+</li>
+<li>rangeDatePicker React, javascript 컴포넌트의 사이즈를 수정했습니다.</li>
+<li>rangeDatePicker 컴포넌트의 사이즈를 수정하였습니다.<!-- -->
+<ul>
+<li>'xs', 'sm' 사이즈를 추가하였습니다.</li>
+</ul>
+</li>
+<li>rangeDatePickerWithButtons 컴포넌트의 버튼 사이즈를 수정하였습니다.<!-- -->
+<ul>
+<li>기존 사이즈와 동일하게 적용되도록 오류를 개선하였습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.3.0#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li>select <a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/select#%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C-%EC%98%88%EC%A0%9C">인터렉티브 예제</a> xs 사이즈 추가</li>
+<li>rangeDatePickerWithButtons 컴포넌트의 <a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/range-date-picker-with-buttons#html-%EB%B2%84%EC%A0%84">html 버전 옵션</a>을 수정하였습니다.<!-- -->
+<ul>
+<li>DatePickerOption 에서 size를 추가하였습니다.</li>
+</ul>
+</li>
+<li>rangeDatePicker, rangeDatePickerWithButton <a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/range-date-picker-with-buttons#size-%EC%98%88%EC%8B%9C">size</a> 관련 문서를 수정했습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.2.1]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.1</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.1</guid>
+            <pubDate>Fri, 01 Aug 2025 08:50:13 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.2.1)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v121">ui-admin 릴리즈 노트 (v1.2.1)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.1#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v121" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.2.1)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.2.1)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 8. 1. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.1#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li><code>@ncds/ui-admin-icon</code> 의존성의 버전을 0.1.1 로 업데이트하였습니다.<!-- -->
+<ul>
+<li>solid 타입의 아이콘이 추가되었습니다. (<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/icon">아이콘 문서 참고</a>)</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.2.0]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.0</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.0</guid>
+            <pubDate>Mon, 28 Jul 2025 04:49:09 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.2.0)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v120">ui-admin 릴리즈 노트 (v1.2.0)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.0#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v120" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.2.0)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.2.0)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 28. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="신규-기능">신규 기능<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.0#%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5" class="hash-link" aria-label="신규 기능에 대한 직접 링크" title="신규 기능에 대한 직접 링크">​</a></h3>
+<ul>
+<li><code>FileInput</code> 컴포넌트를 추가하였습니다.</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.0#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li><code>@ncds/ui-admin-icon</code> 의존성의 버전을 0.0.17 로 업데이트하였습니다.<!-- -->
+<ul>
+<li>아이콘 컴포넌트 동적 로딩이 최적화되었습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.2.0#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li><code>FileInput</code> <a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/input#%ED%8C%8C%EC%9D%BC-%EC%9E%85%EB%A0%A5-%ED%95%84%EB%93%9C">컴포넌트 데모</a>를 추가하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.1.3]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.3</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.3</guid>
+            <pubDate>Tue, 22 Jul 2025 06:09:59 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.1.3)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v113">ui-admin 릴리즈 노트 (v1.1.3)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.3#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v113" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.1.3)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.1.3)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 22. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.3#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li>range date picker 스타일 및 docs 수정되었습니다.<!-- -->
+<ul>
+<li>date picker maxDate 설정시 next 날짜 버튼 노출 처리되었습니다.</li>
+<li>range date picker <a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/range-date-picker-with-buttons#%EC%A2%85%EB%A3%8C%EC%9D%BC-%EA%B3%A0%EC%A0%95">기간 제한 옵션 사용 예제</a> 수정 되었습니다.</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.1.2]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.2</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.2</guid>
+            <pubDate>Tue, 22 Jul 2025 00:45:43 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.1.2)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v112">ui-admin 릴리즈 노트 (v1.1.2)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.2#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v112" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.1.2)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.1.2)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 22. (한국 표준시)</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.2#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h2>
+<ul>
+<li>RangeDatePicker, RangeDatePickerWithBUttons, DatePicker 컴포넌트 스타일이 수정되었습니다.<!-- -->
+<ul>
+<li>minDate, maxDate 값이 있을 경우 maxDate의 year 스타일 깨지는 이슈 수정 되었습니다.</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.1.1]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.1</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.1</guid>
+            <pubDate>Wed, 16 Jul 2025 08:44:47 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.1.1)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v111">ui-admin 릴리즈 노트 (v1.1.1)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.1#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v111" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.1.1)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.1.1)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 16. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.1#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>RangeDatePickerWithButtons 컴포넌트가 변경되었습니다.<!-- -->
+<ul>
+<li>fixedEndDate props 추가 되었습니다.</li>
+<li>endDate의 날짜를 고정하는 props 입니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.1#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li>RangeDatePickerWithButtons 문서가 수정 되었습니다.<!-- -->
+<ul>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/range-date-picker-with-buttons#props">fixedEndDate 옵션</a> 추가 되었습니다.</li>
+<li><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/range-date-picker-with-buttons#%EC%A2%85%EB%A3%8C%EC%9D%BC-%EA%B3%A0%EC%A0%95">종료일 고정</a> 예제 추가 되었습니다.</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.1.0]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.0</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.0</guid>
+            <pubDate>Fri, 11 Jul 2025 03:01:26 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.1.0)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v110">ui-admin 릴리즈 노트 (v1.1.0)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.0#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v110" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.1.0)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.1.0)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 11. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.1.0#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Radio 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+<li>sm 사이즈가 xs 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+<li>Checkbox 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+<li>sm 사이즈가 xs 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+<li>DatePicker 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 sm 사이즈에서 xs 사이즈로 변경되었습니다.</li>
+<li>sm 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+<li>HorizontalTab 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 sm 사이즈로 변경되었습니다.</li>
+<li>xs 사이즈가 sm 사이즈로 변경되었습니다.</li>
+<li>sm 사이즈가 md 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 lg 사이즈로 변경되었습니다.</li>
+<li>인터랙티브 예제에 사이즈 선택 옵션을 추가하였습니다.</li>
+</ul>
+</li>
+<li>ButtonGroup 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>sm 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+<li>lg 사이즈가 md 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+<li>Textarea 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>sm 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+<li>PasswordInput 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 xs 사이즈로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+<li>Input 컴포넌트의 사이즈가 변경되었습니다.<!-- -->
+<ul>
+<li>기본 사이즈가 xs로 변경되었습니다.</li>
+<li>md 사이즈가 sm 사이즈로 변경되었습니다.</li>
+</ul>
+</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.0.2]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.2</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.2</guid>
+            <pubDate>Thu, 10 Jul 2025 06:38:37 GMT</pubDate>
+            <description><![CDATA[ui-admin 릴리즈 노트 (v1.0.2)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v102">ui-admin 릴리즈 노트 (v1.0.2)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.2#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v102" class="hash-link" aria-label="ui-admin 릴리즈 노트 (v1.0.2)에 대한 직접 링크" title="ui-admin 릴리즈 노트 (v1.0.2)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 10. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="기능-개선">기능 개선<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.2#%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0" class="hash-link" aria-label="기능 개선에 대한 직접 링크" title="기능 개선에 대한 직접 링크">​</a></h3>
+<ul>
+<li>Next.js에서 발생하는 CSS Imported by a Dependency 오류를 수정하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.0.1]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.1</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.1</guid>
+            <pubDate>Wed, 09 Jul 2025 00:45:56 GMT</pubDate>
+            <description><![CDATA[UI-Admin 릴리즈 노트 (v1.0.1)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v101">UI-Admin 릴리즈 노트 (v1.0.1)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.1#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v101" class="hash-link" aria-label="UI-Admin 릴리즈 노트 (v1.0.1)에 대한 직접 링크" title="UI-Admin 릴리즈 노트 (v1.0.1)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 7. 9. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="오류-수정">오류 수정<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.1#%EC%98%A4%EB%A5%98-%EC%88%98%EC%A0%95" class="hash-link" aria-label="오류 수정에 대한 직접 링크" title="오류 수정에 대한 직접 링크">​</a></h3>
+<ul>
+<li>패키지 사용 시 발생하던 의존성 오류를 수정하였습니다.<!-- -->
+<ul>
+<li><code>moment</code>, <code>lodash</code>, <code>lodash-es</code> 의존성이 추가되었습니다.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin-1.0.1#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li><strong><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/getting-started#%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95">시작하기</a></strong> 문서에서 메인 스타일 파일의 임포트 경로를 수정하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[v1.0.0]]></title>
+            <link>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin</link>
+            <guid>https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin</guid>
+            <pubDate>Tue, 17 Jun 2025 10:24:13 GMT</pubDate>
+            <description><![CDATA[UI-Admin 릴리즈 노트 (v1.0.0)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ui-admin-릴리즈-노트-v100">UI-Admin 릴리즈 노트 (v1.0.0)<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin#ui-admin-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v100" class="hash-link" aria-label="UI-Admin 릴리즈 노트 (v1.0.0)에 대한 직접 링크" title="UI-Admin 릴리즈 노트 (v1.0.0)에 대한 직접 링크">​</a></h2>
+<p><strong>변경일:</strong> 2025. 6. 17. (한국 표준시)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="문서">문서<a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/releases/ui-admin/release-note-ui-admin#%EB%AC%B8%EC%84%9C" class="hash-link" aria-label="문서에 대한 직접 링크" title="문서에 대한 직접 링크">​</a></h3>
+<ul>
+<li>NCDS Admin의 <strong><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/intro">소개 및 사용방법</a></strong> 문서를 추가하였습니다.</li>
+<li>NCDS Admin의 <strong><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/components/badge">컴포넌트</a></strong> 문서를 추가하였습니다.</li>
+<li>NCDS Admin의 <strong><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/icon">아이콘</a></strong> 문서를 추가하였습니다.</li>
+<li>NCDS Admin의 <strong><a href="https://nhn-commerce-fe.github.io/ncds-admin-docs/archive/@ncds/ui-admin/1.5.5/docs/step-guide/quick-start">스텝가이드</a></strong> 문서를 추가하였습니다.</li>
+</ul>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkncds_admin_docs=self.webpackChunkncds_admin_docs||[]).push([[81903],{1912:s=>{s.exports=JSON.parse('{"blogBasePath":"/ncds-admin-docs/archive/@ncds/ui-admin/1.0.2/blog","blogTitle":"NCDS Admin \ub9b4\ub9ac\uc988\ub178\ud2b8","authorsListPath":"/ncds-admin-docs/archive/@ncds/ui-admin/1.0.2/blog/authors"}')}}]);

@@ -1,0 +1,75 @@
+# ncds-admin-docs 조립 워크플로 — 통합 레포 main 의 .github/workflows/assemble.yml 에 둔다.
+# src/real(루트) · src/alpha(/alpha/) · src/archive(/archive/) 를 한 사이트로 합쳐 GitHub Pages 에 배포한다.
+# ncds 배포 스크립트(publish:ds · publish:archive)가 push 뒤 workflow_dispatch API 로 실행을 요청한다.
+name: assemble
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 실행 중인 조립은 끝까지 진행하고, 대기 중인 요청은 가장 최근 것 하나만 남긴다.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # 소스 브랜치가 하나라도 없으면 checkout 이 실패해 조립이 멈춘다.
+      - name: src/real 받기
+        uses: actions/checkout@v4
+        with:
+          ref: src/real
+          path: real
+          persist-credentials: false
+
+      - name: src/alpha 받기
+        uses: actions/checkout@v4
+        with:
+          ref: src/alpha
+          path: alpha
+          persist-credentials: false
+
+      - name: src/archive 받기
+        uses: actions/checkout@v4
+        with:
+          ref: src/archive
+          path: archive
+          persist-credentials: false
+
+      - name: 조립
+        run: |
+          set -euo pipefail
+          for dir in alpha archive; do
+            if [ -e "real/$dir" ]; then
+              echo "::error::src/real 최상위에 $dir 가 있어 /$dir/ 경로와 겹칩니다"
+              exit 1
+            fi
+          done
+          mkdir -p site/alpha site/archive
+          rsync -a --exclude .git real/ site/
+          rsync -a --exclude .git alpha/ site/alpha/
+          rsync -a --exclude .git archive/ site/archive/
+          touch site/.nojekyll
+          echo "real=$(git -C real rev-parse --short=12 HEAD) alpha=$(git -C alpha rev-parse --short=12 HEAD) archive=$(git -C archive rev-parse --short=12 HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
